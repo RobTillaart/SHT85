@@ -47,15 +47,16 @@ void setup()
   }
 
   //  initialize 4 SHT85's
+  //  rotate over all SHT85's
   for (int channel = 0; channel < 4; channel++)
   {
     Serial.print(channel);
-    MP.selectChannel(channel);  //  rotate over all SHT85's
+    MP.selectChannel(channel);
     if (sht.begin() == false)
     {
       Serial.println("\tconnect error.");;
     }
-    else 
+    else
     {
       Serial.println("\tOK!.");;
     }
@@ -70,9 +71,12 @@ void loop()
 {
   Serial.print(millis());
   Serial.print("\t");
+  //  rotate over all SHT85's
   for (int channel = 0; channel < 4; channel++)
   {
-    sht.read();         //  default = true/fast       slow = false
+    Serial.print(channel);
+    MP.selectChannel(channel);
+    sht.read();  //  default = true/fast       slow = false
     Serial.print(sht.getTemperature(), 1);
     Serial.print("\t");
     Serial.print(sht.getHumidity(), 1);

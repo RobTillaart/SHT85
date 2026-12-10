@@ -73,9 +73,9 @@ The SHT4x series is slightly faster than the SHT3x series.
 
 ### I2C performance
 
-The SHT85 sensors should work (I2C) up to 1000 KHz. 
-During tests with an Arduino UNO R3 it stopped between 500 - 550 KHz.
-So to be safe I recommend not to use the sensor above 400 KHz.
+The SHT85 sensors should work (I2C) up to 1000 kHz. 
+During tests with an Arduino UNO R3 it stopped between 500 - 550 kHz.
+So to be safe I recommend not to use the sensor above 400 kHz.
 Also the differences in read time becomes quite small. (max 15% gain).
 
 See indicative output example sketch. 
@@ -84,17 +84,17 @@ SPS (= samples per second) are added later.
 
 |  I2C speed  |  read ms  |  SPS  |  notes  |
 |:-----------:|:---------:|:-----:|:--------|
-|    50 KHz   |    6.60   |  123  |
-|   100 KHz   |    5.11   |  140  |  default
-|   150 KHz   |    4.79   |       |
-|   200 KHz   |    4.64   |  140  |
-|   250 KHz   |    4.56   |       |
-|   300 KHz   |    4.50   |  164  |
-|   350 KHz   |    4.47   |       |
-|   400 KHz   |    4.45   |  164  |  max advised
-|   450 KHz   |    4.43   |       |
-|   500 KHz   |    4.42   |  163  |
-|   550 KHz   |    ----   |       |  fail 
+|    50 kHz   |    6.60   |  123  |
+|   100 kHz   |    5.11   |  140  |  default
+|   150 kHz   |    4.79   |       |
+|   200 kHz   |    4.64   |  140  |
+|   250 kHz   |    4.56   |       |
+|   300 kHz   |    4.50   |  164  |
+|   350 kHz   |    4.47   |       |
+|   400 kHz   |    4.45   |  164  |  max advised
+|   450 kHz   |    4.43   |       |
+|   500 kHz   |    4.42   |  163  |
+|   550 kHz   |    ----   |       |  fail 
 
 
 At 10% load the SHT85 can be used to make about 10 - 15 SPS.
@@ -135,6 +135,7 @@ SHT series temperature sensors
 - https://github.com/RobTillaart/SHT31 Sensirion humidity / temperature sensor
 - https://github.com/RobTillaart/SHT31_SW  = softWire based I2C.
 - https://github.com/RobTillaart/SHT31_SWW = softWire based I2C.
+- https://github.com/RobTillaart/SHT4x - library for the SHT4x sensor
 - https://github.com/RobTillaart/SHT85 Sensirion humidity / temperature sensor
 - https://github.com/RobTillaart/tinySHT2x
 
