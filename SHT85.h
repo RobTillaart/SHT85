@@ -2,7 +2,7 @@
 //
 //    FILE: SHT85.h
 //  AUTHOR: Rob Tillaart
-// VERSION: 0.6.3
+// VERSION: 0.6.4
 //    DATE: 2021-02-10
 // PURPOSE: Arduino library for the SHT85 temperature and humidity sensor
 //          https://nl.rs-online.com/web/p/temperature-humidity-sensor-ics/1826530
@@ -25,7 +25,7 @@
 #include "Wire.h"
 
 
-#define SHT_LIB_VERSION                 (F("0.6.3"))
+#define SHT_LIB_VERSION                 (F("0.6.4"))
 #define SHT85_LIB_VERSION               SHT_LIB_VERSION
 
 #ifndef SHT_DEFAULT_ADDRESS
@@ -33,26 +33,26 @@
 #endif
 
 //  fields readStatus
-#define SHT_STATUS_ALERT_PENDING        (1 << 15)
-#define SHT_STATUS_HEATER_ON            (1 << 13)
-#define SHT_STATUS_HUM_TRACK_ALERT      (1 << 11)
-#define SHT_STATUS_TEMP_TRACK_ALERT     (1 << 10)
-#define SHT_STATUS_SYSTEM_RESET         (1 << 4)
-#define SHT_STATUS_COMMAND_STATUS       (1 << 1)
-#define SHT_STATUS_WRITE_CRC_STATUS     (1 << 0)
+const uint16_t SHT_STATUS_ALERT_PENDING    = 1 << 15;
+const uint16_t SHT_STATUS_HEATER_ON        = 1 << 13;
+const uint16_t SHT_STATUS_HUM_TRACK_ALERT  = 1 << 11;
+const uint16_t SHT_STATUS_TEMP_TRACK_ALERT = 1 << 10;
+const uint16_t SHT_STATUS_SYSTEM_RESET     = 1 << 4;
+const uint16_t SHT_STATUS_COMMAND_STATUS   = 1 << 1;
+const uint16_t SHT_STATUS_WRITE_CRC_STATUS = 1 << 0;
 
 //  error codes
-#define SHT_OK                          0x00
-#define SHT_ERR_WRITECMD                0x81
-#define SHT_ERR_READBYTES               0x82
-#define SHT_ERR_HEATER_OFF              0x83
-#define SHT_ERR_NOT_CONNECT             0x84
-#define SHT_ERR_CRC_TEMP                0x85
-#define SHT_ERR_CRC_HUM                 0x86
-#define SHT_ERR_CRC_STATUS              0x87
-#define SHT_ERR_HEATER_COOLDOWN         0x88
-#define SHT_ERR_HEATER_ON               0x89
-#define SHT_ERR_SERIAL_NUMBER_CRC       0x8A
+const int SHT_OK                    = 0x00;
+const int SHT_ERR_WRITECMD          = 0x81;
+const int SHT_ERR_READBYTES         = 0x82;
+const int SHT_ERR_HEATER_OFF        = 0x83;
+const int SHT_ERR_NOT_CONNECT       = 0x84;
+const int SHT_ERR_CRC_TEMP          = 0x85;
+const int SHT_ERR_CRC_HUM           = 0x86;
+const int SHT_ERR_CRC_STATUS        = 0x87;
+const int SHT_ERR_HEATER_COOLDOWN   = 0x88;
+const int SHT_ERR_HEATER_ON         = 0x89;
+const int SHT_ERR_SERIAL_NUMBER_CRC = 0x8A;
 
 
 class SHT
